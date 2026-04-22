@@ -1,0 +1,12 @@
+# Obsidian — machine-specific
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Claude Code — machine-specific settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# Raw assets (optional — remove this line if quieres versionar los assets)
+raw/assets/
